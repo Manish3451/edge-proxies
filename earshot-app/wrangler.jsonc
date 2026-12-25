@@ -1,0 +1,8 @@
+// Cloudflare Worker "earshot-app": a pass-through proxy so the Earshot app lives at app.mandalmanish.com.
+{
+  "name": "earshot-app",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "routes": [{ "pattern": "app.mandalmanish.com", "custom_domain": true }],
+  "observability": { "enabled": true }
+}

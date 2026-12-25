@@ -1,0 +1,8 @@
+// Cloudflare Worker "folio-proxy": pass-through so the folio app lives at folio.mandalmanish.com.
+{
+  "name": "folio-proxy",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "routes": [{ "pattern": "folio.mandalmanish.com", "custom_domain": true }],
+  "observability": { "enabled": true }
+}

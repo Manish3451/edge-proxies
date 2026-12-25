@@ -1,0 +1,8 @@
+// Cloudflare Worker "relay-proxy": pass-through so the relay app lives at relay.mandalmanish.com.
+{
+  "name": "relay-proxy",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "routes": [{ "pattern": "relay.mandalmanish.com", "custom_domain": true }],
+  "observability": { "enabled": true }
+}

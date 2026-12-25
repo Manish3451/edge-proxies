@@ -1,0 +1,8 @@
+// Cloudflare Worker "continuity-proxy": pass-through so the continuity app lives at continuity.mandalmanish.com.
+{
+  "name": "continuity-proxy",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "routes": [{ "pattern": "continuity.mandalmanish.com", "custom_domain": true }],
+  "observability": { "enabled": true }
+}
